@@ -2,7 +2,7 @@ baseURL = "https://szakky.github.io/blog/"
 title = "szakky's Blog"
 theme = "PaperMod"
 
-languageCode = "ja-jp"
+locale = "ja-jp"
 defaultContentLanguage = "ja"
 hasCJKLanguage = true
 
