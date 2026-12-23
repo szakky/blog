@@ -2,6 +2,7 @@
 kubernetesに入門してみた 実践編
 date: 2026-12-20
 draft: false
+tags: ["kubernetes"]
 ---
 
 # 目次
