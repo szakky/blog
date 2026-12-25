@@ -6,6 +6,7 @@ hiddenInRss: true
 ---
 
 Go、Proxmox、Kubernetes、Neovimを使っています。
+温泉巡りとコーヒー、お茶が好きです。
 
 - GitHub: [szakky](https://github.com/szakky)
 - X: [@szakky_9](https://x.com/szakky_9)
